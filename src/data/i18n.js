@@ -60,7 +60,7 @@ export const TRANSLATIONS = {
     overview: 'Overview',
     highlights: 'Highlights',
     reviews: 'Reviews',
-    includes: 'What's included',
+    includes: "What's included",
     ai_tips: 'AI insider tips',
     get_tips: 'Get tips',
     ai_summary: 'AI review summary',
